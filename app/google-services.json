@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754416398690",
+    "project_id": "empower-f98ac",
+    "storage_bucket": "empower-f98ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754416398690:android:1d53695fcbc4c7ed8cfc3b",
+        "android_client_info": {
+          "package_name": "com.example.empowermentlibrary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD54B1PJfqwcqgIL7oKLl11OCViUaSRLmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
